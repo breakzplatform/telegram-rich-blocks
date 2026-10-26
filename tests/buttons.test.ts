@@ -43,6 +43,7 @@ for (const body of [
   `Go | callback:${"a".repeat(65)}`,
   `Go | callback:${"é".repeat(33)}`,
   "Go | callback:",
+  "Go | callback:perm:allow:abcde",
   "Go | callback:x | bogus",
   "Go | https://example.com | link",
   "Go | https://example.com | bogus",
@@ -62,6 +63,7 @@ test("raw blocks validate callback data and styles", () => {
   for (const button of [
     { callback_data: "a".repeat(65) },
     { callback_data: "" },
+    { callback_data: "perm:allow:abcde" },
     { callback_data: "x", url: "https://example.com" },
     { url: "https://example.com", style: "link" },
     { callback_data: "x", style: "loud" },
