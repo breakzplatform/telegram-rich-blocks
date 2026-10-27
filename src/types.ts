@@ -29,10 +29,14 @@ export interface RichMessageButton {
   style?: string;
   [field: string]: unknown;
 }
+// The official Telegram plugin shares the bot and approves tool calls on
+// `perm:allow:<id>` callbacks, so a message sent here must never carry one.
+const reservedCallbackPrefix = "perm:";
 export const callbackDataValid = (value: unknown) =>
   typeof value === "string" &&
   value.length > 0 &&
-  Buffer.byteLength(value, "utf8") <= 64;
+  Buffer.byteLength(value, "utf8") <= 64 &&
+  !value.startsWith(reservedCallbackPrefix);
 export interface Block {
   type: string;
   text?: RichText;

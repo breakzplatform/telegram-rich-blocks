@@ -289,7 +289,7 @@ Telegram's native rich Markdown parser. It emits explicit blocks without
 | `<details><summary>T</summary>body</details>` | Details; body supports this dialect; optional `open` |
 | Fenced `footer` | Footer with inline formatting |
 | Fenced `buttons`, lines `Label \| https://url [\| style]` | URL buttons; rows of at most eight, labels stay plain |
-| Fenced `buttons`, lines `Label \| callback:data [\| style]` | Callback buttons; `data` is 1–64 UTF-8 bytes without spaces |
+| Fenced `buttons`, lines `Label \| callback:data [\| style]` | Callback buttons; `data` is 1–64 UTF-8 bytes without spaces, not starting with `perm:` (reserved by the official plugin's permission buttons) |
 | Fenced `map`, `lat,lon[,zoom]` | Map; latitude ±90, longitude ±180, integer zoom 0–24 |
 | Standalone `![caption](https://url/photo.jpg)` | Photo for .jpg/.jpeg/.png/.webp URLs |
 | Standalone `![caption](https://url/report.pdf)` | Document for .pdf/.zip URLs |

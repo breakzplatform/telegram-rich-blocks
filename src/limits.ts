@@ -70,7 +70,9 @@ function measure(value: unknown, depth = 0, context = ""): Usage {
           button.callback_data !== undefined &&
           !callbackDataValid(button.callback_data)
         )
-          throw new InputError("callback_data must be 1-64 bytes");
+          throw new InputError(
+            'callback_data must be 1-64 bytes and not start with "perm:"',
+          );
         if (
           button.style !== undefined &&
           (!buttonStyles.has(String(button.style)) ||
