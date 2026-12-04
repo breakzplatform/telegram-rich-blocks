@@ -1,12 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 — 2026-12-04
 
 ### Security
 
 - Callback data starting with `perm:` is rejected. The official Telegram plugin
   shares the bot and approves a pending tool call on `perm:allow:<id>`, so an
   agent could have sent a button that, once tapped, approved its own request.
+- Dependencies: patched the body-parser and fast-uri advisories.
+- CI: GitHub Actions pinned to commit SHAs.
 
 ## 0.2.0 — 2026-10-18
 

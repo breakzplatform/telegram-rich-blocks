@@ -1,7 +1,7 @@
 ---
 name: telegram-rich-replies
 description: "Telegram rich messages beyond tables: maps, buttons, media, footers, edits (telegram-rich-blocks MCP)."
-version: 0.2.0
+version: 0.2.1
 author: Joselito
 license: Apache-2.0
 platforms: [linux, macos]

@@ -1,6 +1,6 @@
 {
   "name": "telegram-rich-blocks",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Telegram Bot API rich messages (tables, maps, buttons, details) from Markdown, for agents, scripts and n8n",
   "type": "module",
   "license": "Apache-2.0",

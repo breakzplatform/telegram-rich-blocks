@@ -8,7 +8,7 @@ import { callTool, toolsFor, configuredToken } from "./plugin";
 import { redact } from "./api";
 export async function startMcp(): Promise<void> {
   const server = new Server(
-    { name: "telegram-rich-blocks", version: "0.2.0" },
+    { name: "telegram-rich-blocks", version: "0.2.1" },
     { capabilities: { tools: {} } },
   );
   server.setRequestHandler(ListToolsRequestSchema, async () => ({
